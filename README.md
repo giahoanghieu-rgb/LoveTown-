@@ -58,3 +58,4 @@ This is a complete runnable **starter/MVP source project**, not a finished comme
 - PC: W/A/S/D or arrow keys.
 - Mobile: touch and drag the left joystick.
 - Click HUD actions to open jobs, shop, business, event and residents.
+LoveTown 2.0 - Trigger deployment
