@@ -1,4 +1,4 @@
-# LoveTown 2.0 — 3D multiplayer web game starter
+# LoveTown 3.0 — 3D multiplayer web game starter
 
 A playable Three.js town with Supabase Auth, persistent player profiles, realtime presence/position broadcasts and town chat. Responsive HUD includes mobile joystick and landscape layout.
 
@@ -35,6 +35,15 @@ Open the URL printed by Vite, usually `http://localhost:5173`. Register two test
 
 Alternative: Netlify can deploy with build command `npm run build` and publish directory `dist`.
 
+## LoveTown 3.0 updates
+- Updated project and interface version to 3.0.
+- Uses Vietnam/local device date for daily reset rather than UTC date.
+- Event reward is recorded per profile and cannot be claimed repeatedly through the normal UI.
+- Removes remote avatar meshes when their users leave the realtime presence room.
+- Prevents duplicate game startup during auth session restoration and auth callbacks.
+- Adds mobile safe-area spacing, smaller-screen layout adjustments, and accessible viewport zoom.
+- Adds an SQL migration for existing Supabase projects (`event_claimed`).
+
 ## Features included
 - Pastel 3D town made with Three.js primitives: roads, houses, trees, signs, lighting, fog and shadows.
 - Keyboard WASD/arrows and mobile touch joystick.
@@ -58,4 +67,6 @@ This is a complete runnable **starter/MVP source project**, not a finished comme
 - PC: W/A/S/D or arrow keys.
 - Mobile: touch and drag the left joystick.
 - Click HUD actions to open jobs, shop, business, event and residents.
-LoveTown 2.0 - Trigger deployment
+
+## Deploy using only a phone
+See [`HUONG_DAN_UPLOAD_DIEN_THOAI.md`](./HUONG_DAN_UPLOAD_DIEN_THOAI.md) for the step-by-step GitHub + Supabase + Vercel process from Safari/Chrome on iPhone or Android.
